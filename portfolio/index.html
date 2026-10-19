@@ -6,6 +6,10 @@
 <title>Ishita Srimali | Software developer</title>
 <meta name="description" content="Ishita Srimali is a computer science student in Lucknow building full-stack and AI projects, and benchmark tasks for AI coding agents at Handshake AI.">
 <meta name="theme-color" content="#0F1B2D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ishita Srimali | Software developer">
+<meta property="og:description" content="Full-stack projects, AI agents, and the tests that check them. Explore Ishita's work and get in touch.">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1B2D'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%236FE7D8'%3EI%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -181,9 +185,93 @@ a{color:inherit}
   .name .ln>span{animation:none}
   *{transition:none!important}
 }
+/* Portfolio polish: retain the original content and navy / mint identity. */
+:root{--wrap:1240px;--line:#293d56;--muted:#afbdd0}
+body{background:radial-gradient(ellipse at 85% 8%,rgba(111,231,216,.045),transparent 32%),var(--bg)}
+::selection{background:var(--signal);color:var(--bg)}
+.skip-link{position:fixed;top:12px;left:20px;z-index:100;padding:10px 18px;background:var(--signal);color:var(--bg);font:600 1rem var(--f-display);border-radius:8px;transform:translateY(-160%)}
+.skip-link:focus{transform:translateY(0)}
+.top{background:rgba(15,27,45,.94)}
+.top-in{height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand::before{content:'IS';display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(111,231,216,.4);border-radius:10px;font:500 .78rem var(--f-mono);color:var(--signal);background:rgba(111,231,216,.05)}
+.top nav{font-size:.88rem}
+.top nav a{transition:color .2s,border-color .2s}
+.top nav a.pill{padding:9px 18px}
+.hero{padding:clamp(56px,7vw,96px) 0 clamp(64px,8vw,112px)}
+.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4vw,60px);align-items:start}
+.eyebrow{display:flex;align-items:center;gap:9px;font:500 .7rem var(--f-mono);text-transform:uppercase;letter-spacing:.14em;color:var(--signal);margin-bottom:24px}
+.eyebrow::before{content:'';height:6px;width:6px;background:var(--signal);border-radius:50%;box-shadow:0 0 0 5px rgba(111,231,216,.08)}
+.name{font-size:clamp(3.8rem,7.8vw,6.7rem);letter-spacing:-.055em;line-height:.96}
+.name .ln:nth-child(2){color:var(--signal)}
+.lede{font-size:clamp(1.35rem,2.1vw,1.7rem);line-height:1.45;margin-top:26px;max-width:29ch}
+.intro{font:400 1rem/1.8 var(--f-display);margin-top:20px;max-width:46ch}
+.btn{padding:13px 22px;font-size:.9rem;border-radius:10px;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary::after{content:' ↗';margin-left:12px}
+.status{display:flex;align-items:center;gap:10px;font-size:.84rem;margin-top:24px}
+.status::before{content:'';width:7px;height:7px;flex:none;background:var(--signal);border-radius:50%}
+.console{border-radius:16px;box-shadow:0 24px 70px -35px #0008;position:relative;margin-top:4px}
+.c-head{padding:18px 20px;gap:14px;background:linear-gradient(110deg,#1b3050,#182b45)}
+.c-title{font-size:.88rem;display:flex;align-items:center;gap:10px}
+.c-title::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--signal);box-shadow:0 0 12px #6fe7d855}
+.seg{border-radius:8px}
+.seg button{font-size:.75rem;padding:7px 10px;border-radius:5px;min-height:34px}
+.c-body{padding:20px;min-height:470px}
+.cases button{font-size:.78rem;padding:9px 11px;min-height:36px}
+.case-meta{font:400 .77rem/1.7 var(--f-mono);margin:16px 0 12px}
+.stages li{grid-template-columns:56px 1fr;gap:12px;padding:14px 0}
+.s-label{font:500 .7rem/1.6 var(--f-mono);padding-top:3px}
+.s-text{font:400 .83rem/1.75 var(--f-display)}
+.s-mono{font:400 .77rem/1.7 var(--f-mono)}
+.msg{font-style:normal;padding:12px 14px;border-left:2px solid var(--signal)}
+.c-foot{font-size:.73rem;line-height:1.65;padding:14px 20px}
+.sec{padding:clamp(64px,8vw,100px) 0}
+.sec-h{display:flex;align-items:center;gap:18px;font-size:clamp(2rem,4vw,3rem);margin-bottom:36px}
+.sec-h::after{content:'';height:1px;flex:1;background:var(--line);margin-left:12px}
+.section-number{color:var(--signal);font:400 .75rem var(--f-mono);letter-spacing:0}
+.rec{background:linear-gradient(120deg,#172b43,#132238);border:1px solid #36536b;border-radius:16px;position:relative;overflow:hidden}
+.rec::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--signal),transparent)}
+.rec h3{font-size:clamp(2.2rem,3.5vw,3rem)}
+.rec .track{font-size:.8rem;line-height:1.65;margin-top:14px}
+.rec .desc{font-size:1.15rem;line-height:1.7}
+.stack{font:400 .75rem/1.9 var(--f-mono);color:var(--signal);opacity:.92;margin-top:18px}
+.facts dt{font-size:.83rem}
+.facts dd{font-size:1rem;line-height:1.65;margin:5px 0 18px}
+.p-grid{gap:24px;margin-top:24px}
+.proj{position:relative;display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);border-radius:14px;background:rgba(21,38,64,.42);padding:30px;transition:border-color .2s,background .2s}
+.proj:hover{border-color:#456478;background:rgba(21,38,64,.8)}
+.project-number{font:400 .7rem var(--f-mono);color:var(--signal);margin-bottom:18px;letter-spacing:.06em}
+.proj h3{font-size:1.4rem;line-height:1.25}
+.proj p{font-size:1.02rem;line-height:1.7}
+.proj p.stack{font:400 .75rem/1.9 var(--f-mono);color:var(--signal)}
+.links{font-size:.85rem;gap:10px 22px}
+.links a{padding:4px 0;text-decoration:none;border-bottom:1px solid #6fe7d84d;transition:border-color .2s,color .2s}
+.links a:hover{border-bottom-color:var(--signal)}
+.links a[href^="https:"]::after{content:' ↗';font-size:.8em}
+.exp-head h3{font-size:clamp(1.35rem,2.5vw,1.9rem)}
+.exp-head .when{font:400 .75rem/1.7 var(--f-mono)}
+.exp-copy p,.about-copy p{font-size:1.08rem;line-height:1.8}
+.domains{font-size:.86rem}
+.skills dt{font-size:.83rem}
+.skills dd{font-size:1rem}
+.figs figure{background:rgba(21,38,64,.65)}
+.contact{background:linear-gradient(120deg,rgba(111,231,216,.065),transparent 75%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact h2{font-size:clamp(2rem,4.6vw,3.5rem);max-width:20ch;line-height:1.16;letter-spacing:-.035em}
+.contact .mail{font-size:clamp(1.15rem,3.3vw,2.25rem);overflow-wrap:anywhere;line-height:1.6}
+.contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:22px}
+.copy-email{font:500 .78rem var(--f-display);color:var(--text);border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:10px 14px;cursor:pointer;min-height:42px}
+.copy-email:hover{border-color:var(--signal)}
+.copy-status{font:400 .8rem var(--f-display);color:var(--signal)}
+.foot{font-size:.75rem;padding:24px 0 32px}
+@media(min-width:961px){.hero-grid>div:first-child{padding-top:22px}}
+@media(max-width:960px){.hero-grid{grid-template-columns:minmax(0,1fr)}.name{font-size:clamp(4rem,11vw,6rem)}.hero .intro{max-width:58ch}.hero .lede{max-width:36ch}.c-body{min-height:0}.console{max-width:680px;width:100%}}
+@media(max-width:620px){.top-in{height:66px;gap:10px}.brand::before{display:none}.brand .short{color:var(--signal);font-family:var(--f-mono)}.top nav{gap:14px;font-size:.76rem}.top nav a{padding:12px 0}.hero{padding-top:44px}.eyebrow{font-size:.62rem;letter-spacing:.09em}.name{font-size:clamp(3.5rem,15vw,5.8rem)}.intro{font-size:.93rem}.cta{gap:10px}.btn{font-size:.82rem;padding:12px 16px}.c-head,.c-body{padding:16px}.seg button{font-size:.7rem}.stages li{grid-template-columns:48px minmax(0,1fr);gap:10px}.c-body{min-height:500px}.sec-h{gap:12px}.proj{padding:24px}.rec{padding:26px}.contact .mail{font-size:clamp(1rem,4.7vw,1.7rem)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to content</a>
 
 <header class="top">
   <div class="wrap top-in">
@@ -204,6 +292,7 @@ a{color:inherit}
   <section class="hero" aria-label="Introduction">
     <div class="wrap hero-grid">
       <div>
+        <p class="eyebrow">Software developer · Full-stack &amp; AI</p>
         <h1 class="name"><span class="ln"><span>Ishita</span></span><span class="ln"><span>Srimali</span></span></h1>
         <p class="lede">I build agents that finish the job, and the tests that check them.</p>
         <p class="intro">Computer science student in Lucknow. I make full-stack and AI projects, and write benchmark tasks that evaluate AI coding agents at Handshake AI.</p>
@@ -399,6 +488,10 @@ a{color:inherit}
     <div class="wrap">
       <h2 id="h-contact">I'm looking for a software internship. Say hello.</h2>
       <a class="mail" href="mailto:ishitasrimali@gmail.com">ishitasrimali@gmail.com</a>
+      <div class="contact-actions">
+        <button class="copy-email" type="button" id="copyEmail">Copy email</button>
+        <span class="copy-status" id="copyStatus" role="status"></span>
+      </div>
       <p class="links">
         <a href="https://linkedin.com/in/ishita-srimali-726a6b31b">LinkedIn</a>
         <a href="https://github.com/Ishita221">GitHub</a>
@@ -416,6 +509,33 @@ a{color:inherit}
 (function(){
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll('.sec-h').forEach(function(heading, index){
+    var number = document.createElement('span');
+    number.className = 'section-number';
+    number.setAttribute('aria-hidden', 'true');
+    number.textContent = '0' + (index + 1);
+    heading.prepend(number);
+  });
+  document.querySelectorAll('.proj').forEach(function(project, index){
+    var number = document.createElement('span');
+    number.className = 'project-number';
+    number.setAttribute('aria-hidden', 'true');
+    number.textContent = '0' + (index + 2) + ' / PROJECT';
+    project.prepend(number);
+  });
+  document.getElementById('copyEmail').addEventListener('click', async function(){
+    var status = document.getElementById('copyStatus');
+    try {
+      await navigator.clipboard.writeText('ishitasrimali@gmail.com');
+      status.textContent = 'Email copied.';
+      this.textContent = 'Copied ✓';
+      var button = this;
+      setTimeout(function(){ button.textContent = 'Copy email'; status.textContent = ''; }, 3000);
+    } catch (error) {
+      status.textContent = 'Select the email above to copy it, or click it to get in touch.';
+    }
+  });
 
   /* ---------- Recovery agent demo (scripted sample cases) ---------- */
   var cases = [
